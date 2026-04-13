@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "testBookMyShow",
+			"path": "../../../../../../../../Desktop/DikshaCode/testBookMyShow"
+		},
+		{
+			"name": "interview-sapient-bookmyshow",
+			"path": "../../../../../../../../Desktop/interview-sapient-bookmyshow"
+		},
+		{
+			"name": "bookmyshow",
+			"path": "../../../../../.."
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "interactive"
+	}
+}
